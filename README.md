@@ -1,6 +1,6 @@
 # India energy decarbonisation pathway model (EEN1079 Assignment II)
 
-Python model behind the report "A transitional pathway to a net-zero CO2 energy system for India by 2065" (Sanjana V, Dublin City University).
+Python model behind the report "A transitional pathway to a net-zero CO2 energy system for India by 2065" (Saketh Devi Sree Tej Satti, Dublin City University).
 
 ## Files
 
