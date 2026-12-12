@@ -1,0 +1,4 @@
+scenario,size_MW,electrolyser_CF,H2_t_per_yr,LCOH_prod_EUR,LCOH_trans_EUR,LCOH_total_EUR,LCOH_total_INR,grid_share
+Curtailed wind only,6.5,0.152,184.537,8.801,0.268,9.068,906.821,0.283
+Available wind,6.5,0.659,797.985,3.066,0.156,3.222,322.195,0.021
+Full capacity (grid top-up),4.0,1.0,745.532,3.299,0.158,3.457,345.695,0.318

@@ -1,0 +1,64 @@
+{
+ "info": {
+  "cf": 0.329999999999999,
+  "curt": 0.05999999999999999,
+  "curt_GWh": 17.344799999999946
+ },
+ "table": [
+  {
+   "scenario": "Curtailed wind only",
+   "size_MW": 6.5,
+   "electrolyser_CF": 0.152,
+   "H2_t_per_yr": 184.537,
+   "LCOH_prod_EUR": 8.801,
+   "LCOH_trans_EUR": 0.268,
+   "LCOH_total_EUR": 9.068,
+   "LCOH_total_INR": 906.821,
+   "grid_share": 0.283
+  },
+  {
+   "scenario": "Available wind",
+   "size_MW": 6.5,
+   "electrolyser_CF": 0.659,
+   "H2_t_per_yr": 797.985,
+   "LCOH_prod_EUR": 3.066,
+   "LCOH_trans_EUR": 0.156,
+   "LCOH_total_EUR": 3.222,
+   "LCOH_total_INR": 322.195,
+   "grid_share": 0.021
+  },
+  {
+   "scenario": "Full capacity (grid top-up)",
+   "size_MW": 4.0,
+   "electrolyser_CF": 1.0,
+   "H2_t_per_yr": 745.532,
+   "LCOH_prod_EUR": 3.299,
+   "LCOH_trans_EUR": 0.158,
+   "LCOH_total_EUR": 3.457,
+   "LCOH_total_INR": 345.695,
+   "grid_share": 0.318
+  }
+ ],
+ "sens": [
+  {
+   "param": "Energy use \u00b120 %",
+   "lo": 2.6152731886249696,
+   "hi": 3.8286585415942116
+  },
+  {
+   "param": "Capex \u00b130 %",
+   "lo": 2.9052847834081716,
+   "hi": 3.5386204886669086
+  },
+  {
+   "param": "Wind price \u00b130 %",
+   "lo": 2.8654824577011047,
+   "hi": 3.578422814373976
+  },
+  {
+   "param": "Discount rate \u00b125 %",
+   "lo": 3.022653119116302,
+   "hi": 3.434249683851225
+  }
+ ]
+}

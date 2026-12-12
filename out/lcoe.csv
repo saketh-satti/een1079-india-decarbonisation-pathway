@@ -1,0 +1,9 @@
+technology,CF,capex_2025_Cr_per_MW,LCOE_2025,LCOE_2040
+solar,0.19,3.5,2.29,1.69
+wind,0.3,6.5,2.81,2.42
+nuclear,0.8,16.0,3.09,3.09
+coal,0.6,8.34,4.89,4.89
+bio,0.6,6.0,6.03,6.03
+firm,0.1,4.5,13.59,13.59
+hydro,0.33,10.0,3.59,3.59
+"BESS adder (4 h, per kWh shifted)",,4.4,4.69,2.54

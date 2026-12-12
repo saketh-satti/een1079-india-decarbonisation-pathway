@@ -1,0 +1,11 @@
+param,cum_lo,cum_hi,cost_lo,cost_hi
+Solar capex ±30 %,67.983,67.983,3.891,4.263
+Wind capex ±30 %,67.983,67.983,3.971,4.184
+BESS capex ±30 %,67.983,67.983,4.009,4.145
+Nuclear capex ±30 %,67.983,67.983,4.047,4.107
+Discount rate 6 % / 11 %,67.983,67.983,3.763,4.486
+Coal fuel price ±30 %,67.983,67.983,3.831,4.324
+Green H2/NH3 fuel price ±30 %,67.983,67.983,3.964,4.19
+Implementation delay 0 / +5 yr,67.983,91.59,4.077,4.061
+Conventional demand growth ±20 %,65.588,71.138,4.106,4.168
+"Carbon price 0 / INR 2,000 per t",67.983,67.983,4.077,4.603
